@@ -9,8 +9,10 @@ Welcome to the Parallel-Distributed-Computer-Systems wiki!
 
 [CilkPlus Tutorial2](http://faculty.knox.edu/dbunde/teaching/cilk/)
 
+### pthreads
 [POSIX Threads Programming](https://computing.llnl.gov/tutorials/pthreads/)
 
 [Message Passing Interface (MPI)](https://computing.llnl.gov/tutorials/mpi/)
 
+### openMP
 [OpenMP](https://computing.llnl.gov/tutorials/openMP/)
