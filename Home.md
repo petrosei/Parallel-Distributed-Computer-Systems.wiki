@@ -5,6 +5,7 @@ Welcome to the Parallel-Distributed-Computer-Systems wiki!
 [Introduction to Parallel Computing](https://computing.llnl.gov/tutorials/parallel_comp/)
 
 [CilkPlus Tutorial](https://www.cilkplus.org/cilk-plus-tutorial)
+[CilkPlus Tutorial no2] (http://faculty.knox.edu/dbunde/teaching/cilk/)
 
 [POSIX Threads Programming](https://computing.llnl.gov/tutorials/pthreads/)
 
