@@ -14,3 +14,5 @@
 [OpenMP](https://computing.llnl.gov/tutorials/openMP/)
 
 [A good point to start -gr OpenMP](http://www.astro.auth.gr/~niksterg/courses/progtools/1-OpenMP-tutorial.pdf)
+
+[Examples OpenMP](http://www.openmp.org/wp-content/uploads/OpenMP4.0.0.Examples.pdf)
