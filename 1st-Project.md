@@ -12,3 +12,4 @@
 
 ### openMP
 [OpenMP](https://computing.llnl.gov/tutorials/openMP/)
+[A good point to start -gr OpenMP](http://www.astro.auth.gr/~niksterg/courses/progtools/1-OpenMP-tutorial.pdf)
