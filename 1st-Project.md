@@ -15,6 +15,8 @@
 
 [A good point to start -gr OpenMP](http://www.astro.auth.gr/~niksterg/courses/progtools/1-OpenMP-tutorial.pdf)
 
+[Guide into OpenMP](http://bisqwit.iki.fi/story/howto/openmp/)
+
 [Examples OpenMP 4.0.0](http://www.openmp.org/wp-content/uploads/OpenMP4.0.0.Examples.pdf)
 
 [Examples OpenMP 4.5.0](http://www.openmp.org/wp-content/uploads/openmp-examples-4.5.0.pdf)
