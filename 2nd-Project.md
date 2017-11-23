@@ -6,4 +6,5 @@
 
 ### Youtube tutorials for knn algorithm
 [Tutorial 1](https://www.youtube.com/watch?v=UqYde-LULfs)
+
 [Tutorial 2](https://www.youtube.com/watch?v=k_7gMp5wh5A)
